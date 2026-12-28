@@ -1,0 +1,9 @@
+"window.title" = "CUA App Data Permission Demo";
+"description" = "This demo opens and immediately closes a directory handle for TextEdit's app data container. Click the button to request access.";
+"button.request" = "Request demo app data access";
+"status.ready" = "Ready.";
+"status.requesting" = "Request in progress. Check the macOS permission dialog.";
+"fixture.ready" = "The demo marker is ready. Open CUAPermissionDemo and request access.";
+"access.allowed" = "The protected directory handle was opened and closed successfully.";
+"operation.failed" = "The operation failed.";
+"configuration.invalid" = "The demo owner identifier is missing.";

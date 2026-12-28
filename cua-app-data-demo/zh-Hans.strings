@@ -1,0 +1,9 @@
+"window.title" = "CUA App 数据权限 Demo";
+"description" = "此 Demo 尝试打开文本编辑应用数据容器的目录句柄并立即关闭。点击按钮请求访问。";
+"button.request" = "请求访问 Demo 数据";
+"status.ready" = "准备就绪。";
+"status.requesting" = "正在请求，请查看 macOS 权限弹窗。";
+"fixture.ready" = "测试文件已准备好。打开 CUAPermissionDemo 并请求访问。";
+"access.allowed" = "受保护目录句柄已成功打开并关闭。";
+"operation.failed" = "操作失败。";
+"configuration.invalid" = "缺少演示应用的容器标识。";
